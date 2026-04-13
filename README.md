@@ -2,7 +2,7 @@
 
 Custom search engine for OEIS sequences containing specific whole numbers and sequence tags.
 
-Dependancies in requirements.txt
+Dependencies in requirements.txt
 
 When v2/main.py is run, this project opens a tkinter window allowing the user to input a number and a sparcity factor. The program will search the list of OEIS sequences in the src folder to find and display the list of sequences containing specified number where the sequence is relatively sparce near the number of interest (this helps with finding unique sequences where the number is particularly special). The sequences in src/ only contain nonnegative seqeunces, so the program can only presently search through those.
 
